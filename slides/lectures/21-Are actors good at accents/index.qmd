@@ -183,6 +183,12 @@ a set of pronunciation variants that are stereotypical of the accent, pronunciat
 
 :::
 
+## What’s next?
+
+* Monday is a continuation of pop culture by asking\, “Do singers have an accent when they sing?”
+* Quiz 11 in recitation on Friday
+* Be working on Data Analysis \(ask questions\!\)
+
 ## Everyone has an accent
 
 All speech, everyone's speech, is made up of distinctive pronunciation variants that mark you as being from a place, of a class, holding particular political ideologies, etc.
@@ -190,12 +196,13 @@ All speech, everyone's speech, is made up of distinctive pronunciation variants 
 ::: {.incremental}
 
 - Everyone.
-- But it is only "an accent" if someone can hear you and say "oh, you're AMERICAN" (if they're foreigners) or "oh, you're SOUTHERN" if they're yankees, or "oh, you're APPALACHIAN" if they're southerners.
-- And how specific that perception is depends 
+- Most people can't hear their own accent the same way most people can't usually see their own nose or feel their own clothes on their body, or taste their own tongue.
+- We typically only become aware of ourselves if someone can comment "oh, you're AMERICAN" (if they're foreigners) or "oh, you're SOUTHERN" if they're yankees, or "oh, you're APPALACHIAN" if they're southerners.
+- And how specific that perception is depends on how much experience you has with the accent
 
 :::
 
-##
+# Actors use accent to create characters and tell stories
 
 
 ## Storytelling
@@ -226,6 +233,7 @@ All speech, everyone's speech, is made up of distinctive pronunciation variants 
   * It’s about abstract knowledge of what it means to belong to a particular group\, linked to characteristics
   * Widely held and oversimplified
 * Where do these things come from?
+* Actors can use our stereotypes about a particular voice to kind of sketch-in the audience's expectations just by having a particular voice
 
 :::
 
@@ -238,10 +246,9 @@ All speech, everyone's speech, is made up of distinctive pronunciation variants 
   * __It helps us predict our social world: __ We don’t have to worry because you can easily apply your categories to new individuals
   * __It makes us feel good about ourselves: __ We like our own group \(ingroup\) better than other groups \(outgroups\)
   * __It’s automatic: __ They can even be activated and used without you being aware of it
-    * __Subliminal primes __ are stimuli that activate stereotypes without our conscious perception \(subliminal messaging\!\)
 :::
 
-## So what do actors do?
+## So what do actors do, actually?
 
 To sound like they "have" a particular accent, an actor needs to:
 
@@ -256,6 +263,8 @@ play examples of the NYC and Scottish books
 
 :::
 
+<!-- commented out only because we used these in sections on Friday
+
 ## House
 
 {{< video https://youtu.be/1rJU2ZbRtv0?si=VD5obiNcbvDHHrGc width="1200" height="800" >}}
@@ -265,7 +274,15 @@ play examples of the NYC and Scottish books
 
 {{< video https://www.youtube.com/watch?v=RHciHfLX6dw width="1200" height="800" >}}
 
+and then I followed-up/concluded with -->
 
+## Spiderman & Doctor Strange
+
+{{< video https://youtu.be/lCxDqizKXxI?si=Ju4bSX4bOoPXXof7 width="1200" height="800" >}}
+
+## Tom Holland & Benedict Cumbersnoot
+
+{{< video https://youtu.be/IVScTpD-M6Y?si=EJvptxg682GOWstI width="1200" height="800" >}}
 
 ## When it doesn't work
 
@@ -297,10 +314,29 @@ Can you name a movie/TV show and actor in it where you thought the accent was so
 
 ---
 
+# Do singers lose their accent when they sing?
+
+## Myths about singing
+
+::: {.incremental}
+
+- There is a common misconception that people _lose_ their accent when they sing
+- This mistake depends on the **language ideology** that accents are:
+    - found in only a few, strange places (e.g. Boston, Canada, The South™, New York)
+    - disappearing due to some modern technological influence (printing press, novels, telegraph, radio, tv, movies, the internet, etc.)
+    - only a light veneer, a gentle sprinkling of flavor, on top of "normal" speech
+:::
+
+## Facts about singing (and accents)
+
+- Speech (including singing) is made of accent the way a this table is made of wood
+- Speech (including singing) is made of accent the way an onion is made of onion
+- If you can't hear an accent in a song it's due to one of two things:
+  1. The accent is such a part of the genre that you would only really notice if someone didn't imitate it
+  2. The person is a classically-trained singer and has trained to perform their language's singing accent
+
 ## What’s next?
 
-* Monday is a continuation of pop culture by asking\, “Do singers have an accent when they sing?”
-* Quiz 11 in recitation on Friday
-* Be working on Data Analysis \(ask questions\!\)
+* have a wonderful, safe Thanksgiving break!
 
 ## References
