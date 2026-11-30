@@ -1,65 +1,114 @@
 ---
-title: "Presentation Title"
-author: "Author"
-format: 
+title: "Where do movie languages come from?"
+subtitle: "Lin 211 • Section 3, Part 10"
+date: 11/18/2026
+categories: [Language & Culture]
+bibliography: includes/references.bib
+authors:
+  - name: Kevin B McGowan
+    orcid: 0000-0002-8214-1901
+    email: kbmcgowan@uky.edu
+tbl-cap-location: bottom
+format:
   revealjs:
     slide-number: c/t
-    width: 1600
-    height: 900
-    logo: img/logo.png
-    footer: "Organization"
-    incremental: true
-    theme: [simple]
+    width: 1280
+    height: 720
+    footer: "Language & Culture"
+    incremental: false
+    scrollable: true
+    theme: includes/sky.scss
+    css:
+      - includes/inline-fragment.css
+      - includes/custom.css
+    template-partials:
+      - includes/title-slide.html
+    pointer:
+      - # set pointer configuration options here
+revealjs-plugins:
+  - pointer
+  - animate
+filters: 
+  - animate
 ---
-# Can you make your own language?
 
-# Language and Culture
+## Ling Link
 
+:::::: {.columns}
+::: {.column width="50%"}
 
----
+![](images/captain-marvel.jpg)
+:::
 
-
-![](images/23-Can%20you%20make%20your%20own%20language_0.jpg)
-
-# Ling Link
-
-
-
-* Are you a fan of science fiction? Great\! Name as many fictional languages that belong to \(science\) fictional universes\!
+::: {.column width="50%"}
+* Name as many fictional languages that belong to fictional universes\!
   * This might be in books\, movies\, television\, comics\, video games\, etc\.
-  * Even if you aren’t a fan\, can you list some?
-  * Spend a minute talking to your partner about what you know about  __conlangs __ \(we’ll talk about this term soon\!\)
-* Bragging on UK Linguistics: You’ll see a bit about my colleague later\, but one of our undergrads went on to co\-create Torfan\, a language spoken by the inhabitants of Torfa in the movie  _Captain Marvel_ \!
+  * Even if you aren’t a fan\, can you list some (or the media they come from?)
+  * Spend a minute talking to your partner about what you know about  __conlangs__
+:::
+::::::
 
----
+::: {.notes}
 
+* What’s most important about this unit is that nothing we do with language is detached from the rest of what’s going on around us – including our bodies\, our societies\, and our pop worlds\!
 
-# Media
+:::
+
+##
+
+{{< video https://youtu.be/OUA_uF-ZLOc?t=50 width="1200" height="800" >}}
+
+::: {.notes}
+
+51 s  and 4:00m
+
+:::
+
+## UK Grad Co-Creator
 
 [https://news\.cornell\.edu/stories/2019/04/linguistics\-students\-create\-language\-captain\-marvel](https://news.cornell.edu/stories/2019/04/linguistics-students-create-language-captain-marvel) \(story about Joseph Rhyne\)
 
-
----
-
-
-# Recall
+* Bragging on UK Linguistics: One of our former undergrads went on to co-create Torfan, a language spoken by the inhabitants of Torfa in the movie  _Captain Marvel_ \!
 
 
+
+## Recall
+
+
+:::::: {.columns}
+::: {.column width="50%"}
 
 * We’re focusing on the interaction of language and \(pop\) culture
   * Language and the media = mediators between worlds\!
   * Language and movies – storytelling\, dialect coaches
-* To talk about those\, we needed to talk about
-  * Sociolinguistics and linguistic anthropology
-  * Cognition and learning theory
-* What’s most important about this unit is that nothing we do with language is detached from the rest of what’s going on around us – including our bodies\, our societies\, and our pop worlds\!
+  
+:::
 
----
-
+::: {.column width="50%"}
 
 ![](images/23-Can%20you%20make%20your%20own%20language_1.jpg)
+:::
+::::::
 
-# Create your own?
+## Recall
+
+
+:::::: {.columns}
+::: {.column width="50%"}
+
+* To talk about those\, we needed to talk about
+  * Sociolinguistics and linguistic anthropology
+  * Cognition and learning
+
+:::
+
+::: {.column width="50%"}
+
+![](images/23-Can%20you%20make%20your%20own%20language_1.jpg)
+:::
+::::::
+
+## Create your own?
 
 
 
@@ -71,59 +120,28 @@ format:
   * We can also call these kind of languages  __fictional languages__
   * Not all conlangs are just in fictional worlds though – languages like Esperanto exist
 
----
-
-
-# Q slide
-
-Did you or you and your friend/sibling/cousin ever try to make up a language?
-
 
 ---
 
+:::::: {.columns}
+::: {.column width="50%"}
 
 ![](images/23-Can%20you%20make%20your%20own%20language_2.jpg)
 
-# A little plug…
+:::
+::: {.column width="50%"}
 
-We actually teach a whole class on this\!\!
+- We actually teach a whole class on this\!\!
+- LIN 200: How to create your own language
+- Fulfills UK Core Arts and Creativity requirement
+- And can be your other LIN course for C&I majors
+- We regularly offer sections in person and online; fall\, spring\, and summer\!
 
-LIN 200: How to create your own language
-
-Fulfills UK Core Arts and Creativity requirement
-
-And can be your other LIN course for C&I majors
-
-We regularly offer sections in person and online; fall\, spring\, and summer\!
-
-
----
+:::
+::::::
 
 
-# Q slide
-
-Are you planning to sign up for LIN 200 next semester?
-
-Yes\, I’m already signed up
-
-Yes\, I plan to
-
-No\, I already took it
-
-No\, I’m taking a different linguistics class
-
-Maybe\, just not next semester
-
-Probably not\, but I don’t want to hurt Dr\. Cramer’s feelings…
-
-
----
-
-
-![](images/23-Can%20you%20make%20your%20own%20language_3.jpg)
-
-# Why would we make our own?
-
+## Why would we make our own?
 
 
 * Aside from the Hollywood angle\, one might make another language to:
@@ -134,10 +152,7 @@ Probably not\, but I don’t want to hurt Dr\. Cramer’s feelings…
   * Esperanto has gained a bit of ground over time\, but no other  __planned__  languages have really caught on
   * With the advent of the internet\, fans have been more particular about having “good” languages in their films and shows \(and will drag producers online if they don’t\)
 
----
-
-
-
+## What do you need?
 
 * Think about our “bits and pieces” we’ve been discussing
   * Sounds
@@ -151,16 +166,12 @@ Probably not\, but I don’t want to hurt Dr\. Cramer’s feelings…
   * Etc\.\, etc\.\, etc\.
 
 
-# What do you need?
 
-
----
-
-
+## Think about it…
 
 
 * Here is just a small list of things you would need to decide about your language:
-  * Which consonants/vowels?
+  * Which consonant/vowel sounds?
   * How do you make syllables?
   * What are the rules about putting sounds together?
   * Is your language stress\-based or tonal?
@@ -175,21 +186,15 @@ Probably not\, but I don’t want to hurt Dr\. Cramer’s feelings…
   * What is your language’s word order?
 
 
-# Think about it…
-
 
 ---
 
-
-# Media
-
-[https://youtu\.be/4OoFrio2j9o?si=jiGJjzNKlhEEUwDG&t=17](https://youtu.be/4OoFrio2j9o?si=jiGJjzNKlhEEUwDG&t=17)
+{{< video https://youtu.be/4OoFrio2j9o?si=jiGJjzNKlhEEUwDG&t=17 width="1200" height="800" >}}
 
 
----
 
 
-# To be a language…
+## To be a language…
 
 
 
@@ -204,10 +209,8 @@ Probably not\, but I don’t want to hurt Dr\. Cramer’s feelings…
   * __Yotó__  __ __  __yotó__  __\. __
   * __50\,000\, no less\.__
 
----
 
-
-# And…
+## And…
 
 
 
@@ -218,21 +221,20 @@ Probably not\, but I don’t want to hurt Dr\. Cramer’s feelings…
     * Ex\. If your culture is very focused on politeness\, your language will need to have built\-in ways to show deference\, kind of like Japanese does
     * Ex\. If you want to represent a hierarchical society\, you will have standard/proper dialects spoken by those in higher positions and non\-standard versions spoken by people in lower positions
 
----
-
-
-# Media
-
-[https://www\.youtube\.com/watch?v=wGgIyfwG0oY](https://www.youtube.com/watch?v=wGgIyfwG0oY) \(how\)
-
 
 ---
 
+{{< video https://www.youtube.com/watch?v=wGgIyfwG0oY width="1200" height="800" >}}
 
-# Writing system
+
+## Writing system
+
+:::::: {.columns}
+::: {.column width="50%"}
 
 ![](images/23-Can%20you%20make%20your%20own%20language_4.png)
-
+:::
+::: {.column width="50%"}
 
 
 * We already talked about the fact that
@@ -245,21 +247,25 @@ Probably not\, but I don’t want to hurt Dr\. Cramer’s feelings…
   * You can make it up altogether\!
   * Remember – the squiggles we make to represent English are just as arbitrary as any other way to represent language\!
   * Must be systematic\!
+:::
+::::::
 
 ---
 
+{{< video https://www\.youtube\.com/watch?v=4xPuxJkMA5o&t=1s width="1200" height="800" >}}
 
-# Media
+::: {.notes}
 
-[https://www\.youtube\.com/watch?v=4xPuxJkMA5o&t=1s](https://www.youtube.com/watch?v=4xPuxJkMA5o&t=1s) \(Byrds\)
+Byrds!
+
+:::
+
+## Who cares?
 
 
----
 
 
-
-
-* Remember – last class\, we were talking about whether actors are good at doing dialects
+* Remember – last week\, we were talking about whether actors are good at doing dialects
   * We said that this matters for the sake of a believable story\, even in cases where what is going on is not like our own real worlds
   * E\.g\.\, we need someone who “sounds” like they could come from Africa in a story told about a fictional world where people have super high\-tech weapons that we can’t even begin to dream about making in the real world
 * So\, in certain fictional worlds\, it will make the most sense for a culture to have its own language
@@ -269,15 +275,12 @@ Probably not\, but I don’t want to hurt Dr\. Cramer’s feelings…
   * Things like Game of Thrones were more successful because fans got on board with the languages\!
 
 
-# Who cares?
-
-
 ---
 
 
 ![](images/23-Can%20you%20make%20your%20own%20language_5.jpg)
 
-# What’s next?
+## What’s next?
 
 
 
@@ -285,6 +288,5 @@ Probably not\, but I don’t want to hurt Dr\. Cramer’s feelings…
   * “Do animals have language?”
   * Read “LA Times 2018” PDF in Canvas
 * Quiz 12 in recitation on Friday \(last one\!\)
-* Extra credit
 * Data Analysis
 * Evaluations
