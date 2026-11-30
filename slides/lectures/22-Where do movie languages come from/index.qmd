@@ -1,6 +1,7 @@
 ---
 title: "Where do movie languages come from?"
 subtitle: "Lin 211 • Section 3, Part 10"
+description: "<img alt='kevin the minion' src='images/kevin.png'>"
 date: 11/18/2026
 categories: [Language & Culture]
 bibliography: includes/references.bib
@@ -35,12 +36,12 @@ filters:
 ## Ling Link
 
 :::::: {.columns}
-::: {.column width="50%"}
+::: {.column width="30%"}
 
-![](images/captain-marvel.jpg)
+![](images/kevin.png)
 :::
 
-::: {.column width="50%"}
+::: {.column width="70%"}
 * Name as many fictional languages that belong to fictional universes\!
   * This might be in books\, movies\, television\, comics\, video games\, etc\.
   * Even if you aren’t a fan\, can you list some (or the media they come from?)
@@ -66,11 +67,20 @@ filters:
 
 ## UK Grad Co-Creator
 
+:::::: {.columns}
+::: {.column width="50%"}
+
+![](images/captain-marvel.jpg)
+:::
+
+::: {.column width="50%"}
+
 [https://news\.cornell\.edu/stories/2019/04/linguistics\-students\-create\-language\-captain\-marvel](https://news.cornell.edu/stories/2019/04/linguistics-students-create-language-captain-marvel) \(story about Joseph Rhyne\)
 
 * Bragging on UK Linguistics: One of our former undergrads went on to co-create Torfan, a language spoken by the inhabitants of Torfa in the movie  _Captain Marvel_ \!
 
-
+:::
+::::::
 
 ## Recall
 
@@ -101,7 +111,7 @@ filters:
 * To talk about those\, we needed to talk about
   * Sociolinguistics and linguistic anthropology
   * Cognition and learning
-* One of the key things we have said about language is that it is  _acquired_ \, which suggests something that happens to a human naturally
+* One of the key things we have said about language is that the audience is just as responsible for meaning as the talker.
 * Languages that are used in the “real world” are called  __natural languages __ \(sometimes  __natlang__  for short\)
 
 ::::
