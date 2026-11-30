@@ -96,10 +96,15 @@ filters:
 :::::: {.columns}
 ::: {.column width="50%"}
 
+:::: {.incremental}
+
 * To talk about those\, we needed to talk about
   * Sociolinguistics and linguistic anthropology
   * Cognition and learning
+* One of the key things we have said about language is that it is  _acquired_ \, which suggests something that happens to a human naturally
+* Languages that are used in the “real world” are called  __natural languages __ \(sometimes  __natlang__  for short\)
 
+::::
 :::
 
 ::: {.column width="50%"}
@@ -111,9 +116,6 @@ filters:
 ## Create your own?
 
 
-
-* One of the key things we have said about language is that it is  _acquired_ \, which suggests something that happens to a human naturally
-* Languages that are used in the “real world” are called  __natural languages __ \(sometimes  __natlang__  for short\)
 * But\, in “fictional world\(s\)”\, we may run across  __constructed languages __ \(or  __conlangs __ for short\)
   * Conlangs are any language that has been consciously created
   * These might be like Dothraki from  _Game of Thrones _ or various languages in the  _Star Wars _ and  _Marvel _ franchises\, for example
