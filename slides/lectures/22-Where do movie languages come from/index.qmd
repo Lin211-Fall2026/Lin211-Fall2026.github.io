@@ -82,6 +82,26 @@ filters:
 :::
 ::::::
 
+##
+
+:::::: {.columns}
+
+::: {.column width="50%"}
+
+[Wenja (wikipedia)](https://en.wikipedia.org/wiki/Wenja_language)
+
+* And two of our professors, Andrew Byrd & Brenna Reinhardt Byrd, are the co-creators of _two_ conlangs for the video game Far Cry Primal: Wenja and Udam, both based on reconstructions of Proto-Indo-European
+
+:::
+
+::: {.column width="50%"}
+
+![](images/far-cry-primal.jpeg)
+:::
+
+::::::
+
+
 ## Recall
 
 
