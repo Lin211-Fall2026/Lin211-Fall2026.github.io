@@ -1,0 +1,328 @@
+---
+title: "Do animals have language?"
+subtitle: "Lin 211 • Section 3, Part 11"
+date: 12/02/2026
+categories: [Language & Culture]
+bibliography: includes/references.bib
+authors:
+  - name: Kevin B McGowan
+    orcid: 0000-0002-8214-1901
+    email: kbmcgowan@uky.edu
+tbl-cap-location: bottom
+format:
+  revealjs:
+    slide-number: c/t
+    width: 1280
+    height: 720
+    footer: "Language & Culture"
+    incremental: false
+    scrollable: true
+    theme: includes/sky.scss
+    css:
+      - includes/inline-fragment.css
+      - includes/custom.css
+    template-partials:
+      - includes/title-slide.html
+    pointer:
+      - # set pointer configuration options here
+revealjs-plugins:
+  - pointer
+  - animate
+filters: 
+  - animate
+---
+
+
+## Washoe the Chimp
+
+* __Washoe:__ (and others in the same study) represented a second generation of primate language experimentation
+* In the first generation, researchers attempted to teach chimps to **speak** and **understand** spoken language, but this proved hopeless
+* Washoe was taught ASL = better suited for chimps who are known for their manual dexterity\, raised like a human child in most respects\, used 130\+ signs\, understood three times as many
+* Watch this video about Washoe and jot down your thoughts about what’s interesting and how it relates to language
+
+---
+
+
+##
+
+{{< video http://www\.youtube\.com/watch?v=OUwOvF7TqgA width="1200" height="800" >}}
+
+
+::: {.notes}
+
+play the intro to 2:34 and then jump to 4:12
+:::
+
+## Remember: Acquiring a First Language
+
+::: {.fragment}
+
+| Even very young children | |
+|------|------|
+|      | make & hear their language's sounds |
+|      | say many words  |
+|      | make simple statements |
+
+: {.lightbluebox tbl-colwidths="[50,50]"}
+
+:::
+
+::: {.fragment}
+
+| By the age of six! |  |
+|------|------|
+|      | master >= 90% of adult-like speech sounds |
+|      | master 80% of adult grammatical structures |
+
+: {.mediumbluebox tbl-colwidths="[50,50]"}
+
+:::
+
+## Ling Link
+
+* What kind of evidence might demonstrate whether animals do or do not have language?
+* How would it be collected?  How would it be analyzed, tested, and verified?
+* Would you be more interested in whether
+  a. non-human animals can produce and understand human language or
+  b. non-human animals produce and understand complex communication abilities of their own?
+
+::: {.notes"}
+
+are those dogs pressing buttons doing language?
+
+:::
+
+## Observation: 
+
+![](images/the-owl.png){.absolute bottom="0" right="0"}
+
+::: {.r-fit-text .absolute top="150" .fragment .fade-up}
+mode ≠ system
+
+:::
+
+:::: {.absolute top="100" left="50" .fragment}
+⤹ ( human languages are structured systems for making thoughts explicit)
+::::
+
+
+## What is language?
+
+Here are some design features of human languages [@hockett1960origin]:
+
+:::::: {.columns}
+::: {.column width="50%"}
+
+1. Is arbitrary
+2. Has a grammar (syntax)
+3. Exhibits duality of patterning ⭐
+4. Always changes
+
+:::
+::: {.column width="50%"}
+5. Is reflexive ⭐
+6. Is creative
+7. Permits displacement ⭐
+8. Is culturally transmitted
+::: 
+:::::: 
+
+## …exhibits duality of patterning
+
+::: {.incremental}
+
+* __Duality of patterning__ is a feature of language whereby discrete units of language at one level can be combined to create different kinds of units at a higher level
+  * buzzing our vocal folds doesn't _mean_ anything on its own, but
+  * _fan_ has a different meaning than _van_ because [v] has buzzing vocal folds and [f] does not.
+:::
+
+##
+
+![](images/Fig8.5.jpg)
+
+::: {.notes}
+
+Onion, left, is produced with right hand in the 'X' handshape rotated twice in a clockwise direction.
+Apple is identical but performed with the hand against the cheek
+
+:::
+
+## …is reflexive
+
+* Humans can use language to talk *about* language
+* Most of our thoughts are not linguistic in nature, but we can use language as a tool to make sense of (to ourselves, describe (to others), or even just experience our own cognition.
+
+![](images/24-Do animals use language_25.png){.r-stretch .absolute right="0" bottom="0"}
+
+## …permits displacement
+
+::: {.incremental}
+
+- **displacement** is a feature of language that allows us to talk about things that are not present in space or time or both
+  - Humans can talk about things that happened last year or might happen next year
+  - We can talk about things happening on the other side of the world
+  - Or imaginary things that may never happen at all!
+  
+:::
+
+# Question: Do bees have language?
+
+## 
+
+{{< video https://youtu.be/bFDGPgXtK-U
+    title="Honeybees dance!"
+    start="25"
+    width="1200"
+    height="800"
+>}}
+
+## Is a bee dance language?
+
+:::::: {.columns}
+
+::: {.column width="50%"}
+![](images/24-Do%20animals%20use%20language_30.jpg){width="100%"}
+:::
+
+::: {.column width="50%"}
+
+* Angle of dance indicates direction to flower
+* Type of dance indicates distance!
+  * Round dance = 5m from hive
+  * Sickle dance = 5\-20m from hive
+  * Tail\-wagging = 20\+ meters
+
+:::
+:::::: 
+
+## Design features?
+
+:::::: {.columns}
+::: {.column width="50%"}
+
+1. Is arbitrary
+2. Has a grammar (syntax)
+3. Exhibits duality of patterning 
+4. Always changes
+
+:::
+::: {.column width="50%"}
+5. Is reflexive
+6. Is creative
+7. Permits displacement 
+8. Is culturally transmitted
+::: 
+:::::: 
+
+## Design features?
+
+:::::: {.columns}
+::: {.column width="50%"}
+
+1. Is arbitrary
+2. Has a grammar (syntax)
+3. Exhibits duality of patterning 
+4. Always changes
+
+:::
+::: {.column width="50%"}
+5. Is reflexive
+6. Is creative
+7. **Permits displacement** ⭐
+8. Is culturally transmitted
+::: 
+:::::: 
+
+## Eurasian Chaffinche
+
+:::::: {.columns}
+::: {.column width="50%"}
+
+![](images/24-Do%20animals%20use%20language_37.png){width="100%"}
+:::
+
+::: {.column width="50%"}
+
+- Many bird species do not develop fully characteristic songs if they’re not exposed to them early in life
+- @thorpe1958learning studied the Songs of male Eurasian Chaffinces
+- If chaffinches are reared in isolation\, they do sing\, but only the the typical song of the species\.
+- If young chaffinches are reared away from adults\, but with other young chaffinches\, the entire experimental community develops  __an identical song__ \.
+- Castrated chaffinches will not sing
+- Chaffinches given testosterone injections will sing even in November (when they'd normally be silent)
+
+:::
+::::::
+
+## Design features?
+
+:::::: {.columns}
+::: {.column width="50%"}
+
+1. Is arbitrary
+2. Has a grammar (syntax)
+3. Exhibits duality of patterning 
+4. Always changes
+
+:::
+::: {.column width="50%"}
+5. Is reflexive
+6. Is creative
+7. Permits displacement 
+8. Is culturally transmitted
+::: 
+:::::: 
+
+## Design features?
+
+:::::: {.columns}
+::: {.column width="50%"}
+
+1. Is arbitrary
+2. Has a grammar (syntax)
+3. Exhibits duality of patterning 
+4. Always changes
+
+:::
+::: {.column width="50%"}
+5. Is reflexive
+6. Is creative
+7. Permits displacement 
+8. **Is culturally transmitted** ⭐
+::: 
+:::::: 
+
+
+##
+
+
+## Do animals have “Language”?
+
+
+* We find that in  _nearly_  all cases\, systems of non\-human communication:
+  * are non\-arbitrary;
+  * not culturally transmitted;
+  * do not exhibit duality of patterning;
+  * do not change;
+  * lack reflexivity;
+  * do not allow the animal to discuss past\, future or hypothetical events\, and perhaps most importantly
+  * do not have syntactic grammar
+
+---
+
+
+![](images/24-Do%20animals%20use%20language_34.jpg){.r-stretch}
+
+
+## What’s next?
+
+* Come next week for “So\, what?”
+  * “Who really uses this stuff?”
+  * “Why linguistics?”
+  * Read the Conclusion in your textbook for Monday
+* Wrapping up\!
+  * Quiz 12 \(last one\!\) in recitation Friday
+  * Data Analysis – ask questions in recitation\, come see me during our scheduled final exam time in this room
+
+
+# References
+

@@ -55,5 +55,5 @@ $code-block-bg: transparent !default;
 
 // Background generator
 @mixin bodyBackground() {
-  @include radial-gradient( #3d156d, #2f064f);
+  @include radial-gradient( #392842, #552c7f);
 }
