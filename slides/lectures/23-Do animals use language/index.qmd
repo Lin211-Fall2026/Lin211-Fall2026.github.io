@@ -33,6 +33,11 @@ filters:
   - animate
 ---
 
+## Questions for today:
+
+1. Do animals have language?
+2. How would we know?
+3. Is this even the right question?
 
 ## Washoe the Chimp
 
@@ -91,6 +96,23 @@ play the intro to 2:34 and then jump to 4:12
 ::: {.notes"}
 
 are those dogs pressing buttons doing language?
+
+:::
+
+##
+
+{{< video https://youtu.be/cn79Lgfh1hw
+    title="Koko meets Mister Rogers"
+    start="0"
+    width="1200"
+    height="800"
+>}}
+
+::: {.notes}
+
+Notice that if you watch this hoping to see Koko using sign language to communicate then you see Koko using sign language to communicate but if you watch this skeptically what you will see is a Gorilla who can definitely use some signs for words imitating the gesture that her trainer, Penny Patterson, wants her to perform.
+
+We can do better than hoping and guessing.
 
 :::
 
