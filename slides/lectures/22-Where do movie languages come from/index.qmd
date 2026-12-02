@@ -3,6 +3,7 @@ title: "Where do movie languages come from?"
 subtitle: "Lin 211 • Section 3, Part 10"
 description: "<img alt='kevin the minion' src='images/kevin.png'>"
 categories: [Language & Culture]
+date: 11/30/2026
 bibliography: includes/references.bib
 authors:
   - name: Kevin B McGowan
