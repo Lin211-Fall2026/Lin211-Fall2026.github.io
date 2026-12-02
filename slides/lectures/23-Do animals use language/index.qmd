@@ -1,6 +1,7 @@
 ---
 title: "Do animals have language?"
 subtitle: "Lin 211 • Section 3, Part 11"
+description: "<a href='https://uk.instructure.com/files/121248166/download?download_frd=1'>Wilson 2021</a>"
 date: 12/02/2026
 categories: [Language & Culture]
 bibliography: includes/references.bib
@@ -35,13 +36,14 @@ filters:
 
 ## Washoe the Chimp
 
-* __Washoe:__ (and others in the same study) represented a second generation of primate language experimentation
+::: {.incremental}
+
+* __Washoe:__ A chimpanzee subject in the second generation of primate language experimentation
 * In the first generation, researchers attempted to teach chimps to **speak** and **understand** spoken language, but this proved hopeless
 * Washoe was taught ASL = better suited for chimps who are known for their manual dexterity\, raised like a human child in most respects\, used 130\+ signs\, understood three times as many
 * Watch this video about Washoe and jot down your thoughts about what’s interesting and how it relates to language
 
----
-
+:::
 
 ##
 
@@ -293,6 +295,21 @@ Apple is identical but performed with the hand against the cheek
 
 
 ##
+
+{{< video https://youtu.be/WPfq1urFCyQ
+    title="Gorilla Communication"
+    start="4"
+    width="1200"
+    height="800"
+>}}
+
+::: {.notes}
+
+But this set of design features may be the wrong way to think about animal communication.
+
+How do primates communicate naturally?
+
+:::
 
 
 ## Do animals have “Language”?
