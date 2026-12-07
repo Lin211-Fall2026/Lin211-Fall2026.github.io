@@ -283,34 +283,97 @@ Apple is identical but performed with the hand against the cheek
 
 :::
 ::: {.column width="50%"}
+
 5. Is reflexive
 6. Is creative
 7. **Permits displacement** ⭐
 8. Is culturally transmitted
+
 ::: 
 :::::: 
 
 # Today's code is: BUZZ
 
-## Eurasian Chaffinche
+## What’s next?
+
+* Come next week for “So\, what?”
+  * “Who really uses this stuff?”
+  * “Why linguistics?”
+  * Read the Conclusion in your textbook for Monday
+* Wrapping up\!
+  * Quiz 12 \(last one\!\) in recitation Friday
+  * Data Analysis – ask questions in recitation\, come see me during our scheduled final exam time in this room
+
+
+# Do Animals have language?
+
+## Recall
+
+::: {.incremental}
+- Honey Bees can dance about where pollen is (and that's amazing!)
+- But they can't use the same dances to, for example, warn other bees of a danger
+- Hives in different places don't have different accents or dialects
+- Dances don't change over time
+
+:::
+
+## Bird Songs & Calls
+
+- A **bird song** has a specific function: attract mates, ward off rivals, or bond with their mates and young
+- A **bird call** is much more flexible and can be used for a range of communicative purposes
+
+##
+
+{{< video https://youtu.be/inqLudHJTd8 width="1200" height="800" >}}
+
+::: {.notes}
+
+They are clearly able to communicate, but the mere fact that we can enumerate a list of their calls, record them in birding books, write apps that listen for them to tell birds apart, etc. means that they lack features like grammar, arbitrariness, duality of patterning that even human toddlers will master in any language or dialect they are raised in
+
+:::
+
+## Bird Calls
+
+Can mean things like:
+
+::: {.incemental}
+
+- Many birds (including familiar ones like robins, blue jays, chickadees, crows, nuthatch, all signal that danger is near
+- Chickadees may add more 'dees' to their songs to indicate how much danger is present
+- The Red-breasted nuthatch will even _repeat_ warnings they've heard Chickadees making!
+- Where visibility is low, many mother birds will use calls to keep track of where their young are
+
+:::
+
+::: {.notes}
+
+When we linguists say that these types of songs and calls are not LANGUAGE, we're not insulting the birds or diminishing their communicative capacity.  We're pointing out that the arbitrariness, grammatical complexity, flexibility, expressivity, duality of patterning, cultural transmission, and changability of human language set it apart as a separate, species-specific, ability.
+
+:::
+
+## Eurasian Chaffinche Songs
 
 :::::: {.columns}
 ::: {.column width="50%"}
 
 ![](images/24-Do%20animals%20use%20language_37.png){width="100%"}
-:::
 
+:::
 ::: {.column width="50%"}
 
 - Many bird species do not develop fully characteristic songs if they’re not exposed to them early in life
 - @thorpe1958learning studied the Songs of male Eurasian Chaffinces
-- If chaffinches are reared in isolation\, they do sing\, but only the the typical song of the species\.
+- If chaffinches are reared in isolation\, they do sing\, but only the typical song of the species\.
 - If young chaffinches are reared away from adults\, but with other young chaffinches\, the entire experimental community develops  __an identical song__ \.
 - Castrated chaffinches will not sing
 - Chaffinches given testosterone injections will sing even in November (when they'd normally be silent)
 
 :::
 ::::::
+
+::: {.notes}
+
+:::
 
 ## Design features?
 
@@ -324,10 +387,12 @@ Apple is identical but performed with the hand against the cheek
 
 :::
 ::: {.column width="50%"}
+
 5. Is reflexive
 6. Is creative
 7. Permits displacement 
 8. Is culturally transmitted
+
 ::: 
 :::::: 
 
@@ -389,14 +454,9 @@ How do primates communicate naturally?
 
 ## What’s next?
 
-* Come next week for “So\, what?”
-  * “Who really uses this stuff?”
+* Come Wednesday for “So\, what?”
   * “Why linguistics?”
-  * Read the Conclusion in your textbook for Monday
-* Wrapping up\!
-  * Quiz 12 \(last one\!\) in recitation Friday
-  * Data Analysis – ask questions in recitation\, come see me during our scheduled final exam time in this room
-
+  * Bring any questions you might have about the final project, we can work on it together in class
 
 # References
 
